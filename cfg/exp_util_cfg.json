@@ -1,0 +1,26 @@
+{
+    "num_task_sets": 100,
+    "utilization_step": 0.05,
+    
+    "critical_prob_list": [0.1, 0.2, 0.3],
+    "criticality_per_state": false,
+    "num_states_list": [1],
+    
+    "nc_split_constant": 1,
+
+    "util_gen": "uunifast",
+    "period_gen": "log",
+    "period": [100, 10000],    
+    "task_max_utilization": 0.2,
+    
+    "binding_constant": 0.1,
+    "drop_static_r": 0.5,
+
+    "num_tasks": 80,
+    "max_num_task": 80,
+
+    "num_core": 8,
+    "max_num_core": 8,
+
+    "log_path": "output/exp_util"
+}
